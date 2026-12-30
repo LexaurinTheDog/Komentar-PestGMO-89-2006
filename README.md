@@ -1,6 +1,6 @@
 # Komentář k vyhlášce č. 89/2006 Sb., o bližších podmínkách pěstování geneticky modifikované odrůdy
 
-Otevřený komentář k vyhlášce č. 89/2006 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; geneticky modifikovaná odrůda, díl půdního bloku, izolační vzdálenost, obsetí, informování sousedů, ekologické zemědělství, zákon o zemědělství, směrnice 2001/18/ES, příloha
+Otevřený komentář k vyhlášce č. 89/2006 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; geneticky modifikovaná odrůda, díl půdního bloku, izolační vzdálenost, obsetí, sousedního dílu, ekologického zemědělství, zákon o zemědělství, směrnice 2001/18/ES, příloha
 
 Konsolidované znění: dokument e-Sbírky `SB-2006-00089_2017-01-01`.
 
